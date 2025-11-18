@@ -1,0 +1,18 @@
+package studentDatabaseManagementSystem;
+
+public class Person {
+
+    protected String id;
+    protected String name;
+
+    public Person(String id, String name) {
+        this.id = id;
+        this.name = name;
+    }
+
+    public void displayInfo() {
+        System.out.println("The person id is : " + id);
+        System.out.println("The person name is : " + name);
+    }
+
+}
